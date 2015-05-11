@@ -672,10 +672,10 @@
                         <autoresizingMask key="autoresizingMask"/>
                         <subviews>
                             <textField verticalHuggingPriority="750" horizontalCompressionResistancePriority="250" setsMaxLayoutWidthAtFirstLayout="YES" translatesAutoresizingMaskIntoConstraints="NO" id="kwp-Bg-Me2">
-                                <rect key="frame" x="18" y="20" width="234" height="230"/>
+                                <rect key="frame" x="18" y="20" width="234" height="250"/>
                                 <constraints>
                                     <constraint firstAttribute="width" constant="230" id="1Gl-BB-GCo"/>
-                                    <constraint firstAttribute="height" constant="230" id="7N6-tD-W3l"/>
+                                    <constraint firstAttribute="height" constant="250" id="7N6-tD-W3l"/>
                                 </constraints>
                                 <textFieldCell key="cell" controlSize="mini" sendsActionOnEndEditing="YES" alignment="center" placeholderString="unknown chord" id="UPJ-Z5-OSP">
                                     <font key="font" size="50" name="HelveticaNeue-Medium"/>
@@ -685,9 +685,9 @@
                             </textField>
                         </subviews>
                         <constraints>
-                            <constraint firstItem="kwp-Bg-Me2" firstAttribute="top" secondItem="m2S-Jp-Qdl" secondAttribute="top" constant="20" symbolic="YES" id="Bds-yh-RKg"/>
                             <constraint firstAttribute="bottom" secondItem="kwp-Bg-Me2" secondAttribute="bottom" constant="20" id="RT1-d6-P4X"/>
                             <constraint firstAttribute="trailing" secondItem="kwp-Bg-Me2" secondAttribute="trailing" constant="20" symbolic="YES" id="a1A-oR-X4G"/>
+                            <constraint firstItem="kwp-Bg-Me2" firstAttribute="top" secondItem="m2S-Jp-Qdl" secondAttribute="top" id="ttd-e8-6vo"/>
                             <constraint firstItem="kwp-Bg-Me2" firstAttribute="leading" secondItem="m2S-Jp-Qdl" secondAttribute="leading" constant="20" symbolic="YES" id="yDx-5y-yEt"/>
                         </constraints>
                     </view>

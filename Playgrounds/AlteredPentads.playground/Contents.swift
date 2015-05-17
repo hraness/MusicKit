@@ -1,13 +1,13 @@
 import MusicKit
 
 let unalteredTetrads = ChordQuality.UnalteredTetrads
+let diminishedTetrads = [ChordQuality.DiminishedSeventh, ChordQuality.HalfDiminishedSeventh]
+let augmentedTetrads = [ChordQuality.AugmentedSeventh, ChordQuality.AugmentedMajorSeventh]
 var nonDiminishedTetrads = unalteredTetrads.filter {
-    $0 != ChordQuality.DiminishedSeventh &&
-        $0 != ChordQuality.HalfDiminishedSeventh
+    !contains(diminishedTetrads, $0)
 }
 var nonAugmentedTetrads = unalteredTetrads.filter {
-    $0 != ChordQuality.AugmentedSeventh &&
-        $0 != ChordQuality.AugmentedMajorSeventh
+    !contains(augmentedTetrads, $0)
 }
 
 var flatNines = ([String](), [String]())

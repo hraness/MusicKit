@@ -15,13 +15,13 @@ extension UITouch {
     }
 }
 
-extension UIView {
+extension KeyboardView {
     func forceWithTouch(touch: UITouch) -> CGFloat {
         guard #available(iOS 9.0, *) else {
-            return KeyView.defaultForce
+            return self.defaultForce
         }
         guard self.traitCollection.forceTouchCapability == .Available else {
-            return KeyView.defaultForce
+            return self.defaultForce
         }
         return touch.relativeForce
     }

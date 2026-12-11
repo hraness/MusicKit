@@ -2,9 +2,9 @@
 
 MusicKit is a framework and DSL for creating, analyzing, and transforming music in Swift.
 
-My current work is at [Hraness](https://hraness.com/), including
-[Dawn](https://dawnav.com), a TypeScript music SDK and CLI.
-Dawn is a private preview; [installation requires access](https://dawnav.com/install).
+My current work is at [Vapor](https://vapor.town) ([vaportown](https://github.com/vaportown)) and [Hraness](https://hraness.com/), including
+[Vapor Music](https://vapor.town/music) ([vaportown/vapor-music](https://github.com/vaportown/vapor-music)), an open-source TypeScript music SDK and Web Audio synth, and
+[Dawn](https://dawnav.com) (private preview; [installation requires access](https://dawnav.com/install)).
 
 ### Examples
 
